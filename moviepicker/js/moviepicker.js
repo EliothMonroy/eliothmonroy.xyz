@@ -437,6 +437,15 @@ const movies = [
   "Mothers' Instinct",
   "Nocturne",
   "The Altruists",
+  "Daddy's Home",
+  "Silent Night",
+  "Anaconda (China)",
+  "Lake Bodom",
+  "Minority Report",
+  "Annihilation",
+  "The Lair",
+  "Rob1n",
+  "Donnie Darko",
 ];
 
 const random = Math.floor(Math.random() * movies.length);
