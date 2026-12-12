@@ -446,6 +446,7 @@ const movies = [
   "The Lair",
   "Rob1n",
   "Donnie Darko",
+  "Barbarians",
 ];
 
 const random = Math.floor(Math.random() * movies.length);
